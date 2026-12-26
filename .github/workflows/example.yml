@@ -22,7 +22,7 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Conservation check
-        uses: SuperInstance/conservation-action@v1
+        uses: SuperInstance/conservation-action@806b603308373465fe830dfb74b2349c2ad83474
         with:
           gamma: 0.6
           eta: 0.4
@@ -59,7 +59,7 @@ jobs:
           echo "::notice::Computed η=$ETA from $CONFIG_CHANGES config files changed"
 
       - name: Conservation check
-        uses: SuperInstance/conservation-action@v1
+        uses: SuperInstance/conservation-action@806b603308373465fe830dfb74b2349c2ad83474
         with:
           gamma: ${{ steps.estimate.outputs.gamma }}
           eta: ${{ steps.entropy.outputs.eta }}
@@ -86,7 +86,7 @@ jobs:
           fi
 
       - name: Conservation check (fleet budget)
-        uses: SuperInstance/conservation-action@v1
+        uses: SuperInstance/conservation-action@806b603308373465fe830dfb74b2349c2ad83474
         with:
           gamma: 0.3
           eta: 0.2
@@ -111,7 +111,7 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Validate signal (γ=${{ matrix.signal.gamma }}, η=${{ matrix.signal.eta }})
-        uses: SuperInstance/conservation-action@v1
+        uses: SuperInstance/conservation-action@806b603308373465fe830dfb74b2349c2ad83474
         with:
           gamma: ${{ matrix.signal.gamma }}
           eta: ${{ matrix.signal.eta }}
